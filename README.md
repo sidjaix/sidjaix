@@ -16,10 +16,16 @@ I enjoy digging into bugs that others avoid, and I genuinely like refactoring me
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@sidjaix) 
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vikky92.js@gmail.com) 
 
+**
+ASP.NET, C#, .NET Core, Entity Framework Core, SQL SERVER 2019, Docker, Web Api, Rest APIs, React JS, Azure,  AWS(S3, Lambda, CloudWatch, RDS, Event Bus), Git, RabbitMQ, Azure Web App, Azure SQL, Azure Storage, Azure Functions.
+**
+
+
 # 💻 Tech Stack:
+
 ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) 
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) 
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) 
+![MicrosoftSQLServer](https://img.shields.io/badge/Database-SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white&label=Microsoft&color=CC2927) 
 ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) 
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) 
 ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch)
